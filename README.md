@@ -768,3 +768,9 @@ To use the potential in LAMMPS use the following commands:
 pair_style      deepmd ../LSPBI.pb
 pair_coeff      * * Li S B I P
 ```
+# Computational Efficiency （Compared with Mace
+GPU: Tesla V100, 32GB
+Current deep learning force field (by using deepmd): ~ 8 ns/day for 300 atom LSPBI sample
+Mace-omat: ~ 1 ns/day for 300 atom LSPBI sample
+Mace-MP: ~ 1 ns/day for 300 atom LSPBI sample
+![alt text](WX20251128-194847@2x.png)

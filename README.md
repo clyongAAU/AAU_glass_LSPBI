@@ -776,5 +776,5 @@ pair_coeff      * * Li S B I P
 - **Mace-omat:** ~ 1 ns/day for 300 atom LSPBI sample  
 - **Mace-MP:** ~ 1 ns/day for 300 atom LSPBI sample
 
-![alt text](WX20251128-194847@2x.png)
+![alt text](Computational_efficiency-1.png)
 
